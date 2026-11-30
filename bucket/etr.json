@@ -1,16 +1,16 @@
 {
-    "version": "0.11.6",
+    "version": "0.11.7",
     "description": "Reconnecting remote shell over QUIC — a Rust implementation of Eternal Terminal (et)",
     "homepage": "https://github.com/l1a/etr",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/l1a/etr/releases/download/v0.11.6/etr-windows-x86_64.exe#/etr.exe",
-            "hash": "90935a44eb9e09e09891bfbefc37ef66f5e1fccd37bfec1952419ca4cae9570a"
+            "url": "https://github.com/l1a/etr/releases/download/v0.11.7/etr-windows-x86_64.exe#/etr.exe",
+            "hash": "e188fbd7139610b60fd973a1cdc8d992c4b676e3bcc36da1f6b917701d239675"
         },
         "arm64": {
-            "url": "https://github.com/l1a/etr/releases/download/v0.11.6/etr-windows-aarch64.exe#/etr.exe",
-            "hash": "455ad5f7d424cdb832c6c35b886b03307435ddcb690f0771d3d09f5021074a9a"
+            "url": "https://github.com/l1a/etr/releases/download/v0.11.7/etr-windows-aarch64.exe#/etr.exe",
+            "hash": "b765504f2af9efe699a45e4c98d17f257864cdcbc9a0dd2356f4c68841e3edf9"
         }
     },
     "bin": "etr.exe",
